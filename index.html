@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Vevo613 - igre i softver koje razvija Adriano Veverec.">
+    <title>Vevo613 - Development of software</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+<div class="layout">
+    <aside class="sidebar">
+        <a class="brand" href="Vevo613.html">
+            <img src="https://img.itch.zone/aW1nLzIyMjE5NDY5LnBuZw==/100x100%23c/lTde8g.png" alt="Vevo613 logo" width="56" height="56">
+            <span>Vevo613</span>
+        </a>
+
+        <nav aria-label="Glavni izbornik">
+            <ul>
+                <li><a href="Vevo613.html" aria-current="page">Naslovnica</a></li>
+                <li><a href="Devlog.html">Dnevnik razvoja</a></li>
+                <li><a href="Kontakt.html">Kontakt</a></li>
+                <li><a href="https://vevo613.itch.io/">itch.io profil</a></li>
+            </ul>
+        </nav>
+
+        <div class="ideje">
+            <h2>Ideje u planu</h2>
+            <ul>
+                <li>Demo u pregledniku</li>
+                <li>Screenshotovi i GIF-ovi</li>
+                <li>Soundtrack igara</li>
+                <li>Engleska verzija</li>
+                <li>Glasanje za ime igre</li>
+            </ul>
+        </div>
+    </aside>
+
+    <div class="content">
+        <main>
+            <h1>Vevo613</h1>
+            <p class="tagline">Igre i softver. Tim od 1 osobe, budžet od 0€.</p>
+
+            <section>
+                <h2>O nama (meni)</h2>
+                <p>Vevo613 je ogroman tim od 1 osobe s ogromnim budžetom od 0€.</p>
+            </section>
+
+            <section>
+                <h2>Tim</h2>
+                <p><strong>Adriano Veverec</strong> – radi sve u kompaniji i vjerojatno je najbolji programer na svijetu i treba veću plaću.</p>
+            </section>
+
+            <section>
+                <h2>Projekti</h2>
+
+                <article class="opis">
+                    <h3>Mj-run</h3>
+                    <span class="status status-done">Dostupno</span>
+                    <p>Robot Michael Jackson mora moonwalkom doći na koncert da ne razočara fanove.</p>
+                </article>
+
+                <article class="opis">
+                    <h3>Open world trkača igra (Ime nije odabrano)</h3>
+                    <span class="status status-wip">U izradi</span>
+                    <p>Open world trkača igra u svijetu gdje Lambo i Porsche ne postoje...</p>
+                </article>
+            </section>
+
+            <section>
+                <h2>Zašto nama (meni) vjerovati</h2>
+                <blockquote class="opis">
+                    Iskreno, nema dobar i kvalitetan razlog ili objašnjenje, samo, kako Englezi kažu, „Trust the process“.
+                </blockquote>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2026 Vevo613 · <a href="https://vevo613.itch.io/">vevo613.itch.io</a></p>
+        </footer>
+    </div>
+</div>
+<script>
+var imeIgre = "";   // ovdje se sprema ime koje korisnik upiše
+
+document.getElementById("gen-btn").addEventListener("click", function () {
+    var unos = document.getElementById("ime-input").value.trim();
+    if (unos === "") {
+        document.getElementById("gen-result").textContent = "Prvo upiši ime.";
+        return;
+    }
+    imeIgre = unos;
+    document.getElementById("gen-result").textContent = "Predloženo ime: " + imeIgre;
+});
+</script>
+</body>
+</html>
